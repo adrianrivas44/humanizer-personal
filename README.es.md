@@ -4,7 +4,7 @@
 
 [English](README.md) · [Skill en español](translations/es/SKILL.md) · [English skill](SKILL.md)
 
-Creada por [Zero (@adrianrivas44)](https://github.com/adrianrivas44). Versión 0.1.0.
+Creada por [Zero (@adrianrivas44)](https://github.com/adrianrivas44). Versión 0.2.0.
 
 ## Qué busca conseguir
 
@@ -65,7 +65,22 @@ El asistente hace un máximo de tres preguntas por turno, adapta las siguientes 
 - [translations/es/SKILL.md](translations/es/SKILL.md): proceso equivalente en español.
 - [README.md](README.md): presentación e instrucciones en inglés.
 - [Plantilla española](templates/voice-profile.es.md) y [plantilla inglesa](templates/voice-profile.en.md): estructura de la skill que generará cada usuario.
+- [Referencia de patrones de modelo](references/model-patterns.es.md) y [edición inglesa](references/model-patterns.en.md): hábitos que alejan los textos asistidos por IA de la voz del usuario, con fuentes citadas.
+- [scripts/scan.py](scripts/scan.py): escáner opcional en Python 3 que señala dónde aparecen esos patrones, con [pruebas de comportamiento](scripts/test_scan.py).
 - [Casos de evaluación](evaluation/scenarios.md): comprobaciones bilingües y comportamiento esperado; no resultados de pruebas supuestamente ejecutadas.
+
+## Patrones de modelo y escáner opcional
+
+La versión 0.2.0 añade una referencia de hábitos que repiten los borradores de IA: residuos de conversación, importancia inflada, contrastes correctivos del tipo «no es X, es Y», tríos forzados, aperturas y cierres de plantilla, listas con encabezado en negrita y léxico acumulado. La skill los revisa por orden de prioridad y conserva las expresiones que el usuario confirmó como propias. La referencia cita investigación pública hasta diciembre de 2026 e indica qué no es prueba de IA, como la gramática correcta o una raya aislada.
+
+Si tu asistente o tu computadora pueden ejecutar Python 3, el escáner opcional señala dónde aparecen esos patrones en un borrador:
+
+```bash
+python3 scripts/scan.py borrador.md          # .md .txt .docx .html .pdf, o - para entrada estándar
+python3 scripts/scan.py borrador.md --json
+```
+
+Informa una densidad por cada 1.000 palabras para orientar la revisión. No estima autoría, y una densidad baja no vuelve indetectable un texto. Sus pruebas se ejecutan con `python3 -m unittest discover -s scripts -p 'test_*.py'`.
 
 ## Privacidad, integridad y límites
 
@@ -79,6 +94,6 @@ El procedimiento es independiente de proveedor, no está certificado universalme
 
 ## Autoría y reutilización
 
-Creada por Zero (@adrianrivas44), con asistencia de IA para redacción, traducción y revisión. El repositorio publica un flujo de entrevista y calibración, no una copia del catálogo de patrones ni de las muestras de otro proyecto.
+Creada por Zero (@adrianrivas44), con asistencia de IA para redacción, traducción y revisión. El repositorio publica un flujo de entrevista y calibración, no una copia del catálogo de patrones ni de las muestras de otro proyecto. La referencia de patrones de modelo es un resumen original de la investigación pública que cita.
 
 Publicada bajo licencia MIT. Ver [LICENSE](LICENSE).

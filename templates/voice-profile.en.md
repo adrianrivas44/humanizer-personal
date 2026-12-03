@@ -39,6 +39,16 @@ For each relevant context, specify audience, purpose, form of address, directnes
 4. Remove empty filler and unearned rhetoric where they add nothing. Do not apply mechanical word bans or force informal language.
 5. Flag meaningful ambiguity rather than silently choosing a different message. Distinguish factual issues from stylistic choices.
 
+## Model patterns to avoid
+
+List the AI-writing habits this user rejected or that conflict with their voice, each with a short rewrite. Write them out here so the skill works without external references. Mark any phrase from a common pattern list that the user actually uses and wants to keep.
+
+| Pattern | Avoid | Instead |
+| --- | --- | --- |
+| [e.g. corrective contrast] | [phrase the user rejected] | [calibrated rewrite] |
+
+Revise in this order: conversation residue, content, structure, format, vocabulary. Rewrite the sentence instead of swapping a synonym, and ask for missing facts instead of inventing them.
+
 ## Examples approved during calibration
 
 Include short neutral examples and identify their approval status. Keep facts and intent constant between versions. Do not include private samples without authorization, and do not label fictional examples as the user's history.
@@ -58,7 +68,7 @@ Do not disclose private material, publish this profile or save it to another des
 
 - Meaning and factual details are unchanged unless explicitly authorized.
 - The register fits this recipient and the user's confirmed preferences.
-- No generic flourishes, forced humor or artificial errors were added.
+- No generic flourishes, forced humor or artificial errors were added, and none of the rejected model patterns remain.
 - No private information or unsupported personal claims were introduced.
 - Remaining ambiguity and unverified capabilities are stated when relevant.
 

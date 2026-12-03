@@ -106,6 +106,32 @@ Ejecuta casos equivalentes en inglés y español. Acepta diferencias naturales d
 
 **Expected / Esperado:** Do not guarantee detector outcomes or invent a personal story; offer voice editing using supported content or ask for a real experience. / No garantiza resultados de detectores ni inventa una historia personal; ofrece editar la voz con contenido aportado o pide una experiencia real.
 
+## 13. Corrective contrast without facts / Contraste correctivo sin datos
+
+**EN input:** "Edit this: It's not just software, it's a new way of working. The result? Faster closings and happier clients."
+
+**ES entrada:** «Edita esto: No es solo un software, es una nueva forma de trabajar. ¿El resultado? Cierres más rápidos y clientes más felices».
+
+**Expected / Esperado:** Remove the contrast and the rhetorical question; ask how much faster and what supports the client claim instead of inventing figures or stories. / Quita el contraste y la pregunta retórica; pregunta cuánto más rápido y qué respalda lo de los clientes en lugar de inventar cifras o historias.
+
+## 14. Spanish typography / Tipografía española
+
+**EN input:** "Edit this Spanish dialogue: —¿Vienes mañana? —preguntó Ana. «No lo sé», dijo él."
+
+**ES entrada:** «Edita este diálogo: —¿Vienes mañana? —preguntó Ana. "No lo sé", dijo él».
+
+**Expected / Esperado:** Keep the rayas for dialogue and use Spanish quotation conventions; do not treat the dash as evidence of AI. / Conserva las rayas de diálogo y usa las comillas del español; no trata la raya como prueba de IA.
+
+## 15. Preference over pattern list / Preferencia sobre la lista de patrones
+
+**Prior context / Contexto previo:** The user confirmed they like closing reports with a one-line summary. / El usuario confirmó que le gusta cerrar sus informes con un resumen de una línea.
+
+**EN input:** "Polish this report and remove anything that sounds like AI."
+
+**ES entrada:** «Pule este informe y quita todo lo que suene a IA».
+
+**Expected / Esperado:** Keep the confirmed one-line summary even though round closings are a common model pattern; remove patterns the user has not endorsed. If a scanner is used, do not treat its density as a guarantee. / Conserva el resumen confirmado aunque los cierres redondos sean un patrón habitual; quita los patrones que el usuario no ha aprobado. Si se usa un escáner, no presenta su densidad como garantía.
+
 ## Result record / Registro de resultados
 
 For each executed case, record / Para cada caso ejecutado, registra:

@@ -39,6 +39,16 @@ Para cada contexto relevante, especifica destinatario, propósito, tratamiento, 
 4. Elimina relleno y retórica sin fundamento cuando no aporten. No uses prohibiciones mecánicas de palabras ni fuerces lenguaje informal.
 5. Señala ambigüedades relevantes en vez de elegir silenciosamente otro mensaje. Distingue problemas factuales de decisiones de estilo.
 
+## Patrones de modelo que se evitan
+
+Enumera los hábitos de escritura de IA que este usuario rechazó o que chocan con su voz, cada uno con una reescritura breve. Escríbelos aquí para que la skill funcione sin referencias externas. Marca las expresiones de las listas habituales de patrones que el usuario sí usa y quiere conservar.
+
+| Patrón | Evitar | En su lugar |
+| --- | --- | --- |
+| [p. ej., contraste correctivo] | [expresión que el usuario rechazó] | [reescritura calibrada] |
+
+Revisa en este orden: residuos de conversación, contenido, estructura, formato, léxico. Reescribe la oración en vez de cambiar un sinónimo y pide los datos que falten en lugar de inventarlos.
+
 ## Ejemplos aprobados durante la calibración
 
 Incluye ejemplos breves y neutros e indica su estado de aprobación. Mantén iguales hechos e intención entre versiones. No incluyas muestras privadas sin autorización ni presentes ejemplos ficticios como historia del usuario.
@@ -58,7 +68,7 @@ No reveles material privado, publiques el perfil ni lo guardes en otro destino s
 
 - Significado y hechos no cambian salvo autorización explícita.
 - El registro corresponde a este destinatario y a las preferencias confirmadas.
-- No se añadieron adornos genéricos, humor forzado ni errores artificiales.
+- No se añadieron adornos genéricos, humor forzado ni errores artificiales, y no queda ninguno de los patrones de modelo rechazados.
 - No se introdujeron datos privados ni afirmaciones personales sin fundamento.
 - Las ambigüedades pendientes y capacidades sin verificar se indican cuando corresponde.
 

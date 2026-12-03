@@ -4,7 +4,7 @@
 
 [Español](README.es.md) · [English skill](SKILL.md) · [Skill en español](translations/es/SKILL.md)
 
-Created by [Zero (@adrianrivas44)](https://github.com/adrianrivas44). Version 0.1.0.
+Created by [Zero (@adrianrivas44)](https://github.com/adrianrivas44). Version 0.2.0.
 
 ## What it aims to achieve
 
@@ -65,7 +65,22 @@ The assistant asks at most three questions per turn, adapts to previous answers 
 - [translations/es/SKILL.md](translations/es/SKILL.md): equivalent process, Spanish.
 - [README.es.md](README.es.md): Spanish introduction and usage.
 - [English profile template](templates/voice-profile.en.md) and [Spanish profile template](templates/voice-profile.es.md): structure for the user's generated skill.
+- [Model patterns reference](references/model-patterns.en.md) and [Spanish edition](references/model-patterns.es.md): habits that pull AI-assisted text away from the user's voice, with cited sources.
+- [scripts/scan.py](scripts/scan.py): optional Python 3 scanner that lists where those patterns appear, with [behavior tests](scripts/test_scan.py).
 - [Evaluation scenarios](evaluation/scenarios.md): bilingual checks and expected behavior, not claimed test results.
+
+## Model patterns and optional scanner
+
+Version 0.2.0 adds a reference of habits that AI drafts repeat: chat residue, inflated significance, corrective contrasts such as "not X, but Y", forced groups of three, template openings and closings, bold-label lists and clustered vocabulary. The skill revises them in priority order and keeps any phrase the user confirmed as their own. The reference cites public research up to December 2026 and notes what is not evidence of AI, such as correct grammar or a single dash.
+
+If your assistant or computer can run Python 3, the optional scanner lists where those patterns appear in a draft:
+
+```bash
+python3 scripts/scan.py draft.md          # .md .txt .docx .html .pdf, or - for stdin
+python3 scripts/scan.py draft.md --json
+```
+
+It reports a density per 1,000 words to guide revision. It does not estimate authorship, and a low density does not make a text undetectable. Run its tests with `python3 -m unittest discover -s scripts -p 'test_*.py'`.
 
 ## Privacy, integrity and limitations
 
@@ -79,6 +94,6 @@ The procedure is provider-neutral, not universally certified: performance, suppo
 
 ## Authorship and reuse
 
-Created by Zero (@adrianrivas44), with AI assistance for drafting, translation and review. This repository publishes an interview-and-calibration workflow, not a copy of another project's pattern catalog or writing samples.
+Created by Zero (@adrianrivas44), with AI assistance for drafting, translation and review. This repository publishes an interview-and-calibration workflow, not a copy of another project's pattern catalog or writing samples. The model patterns reference is an original summary of the public research it cites.
 
 Released under the MIT License. See [LICENSE](LICENSE).
